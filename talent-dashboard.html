@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AI Talent Hiring Platform student concept.">
+  <title>TalentLens — AI Hiring Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="app-body talent-theme">
+  <div class="dashboard-app">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar__head"><a class="brand" href="index.html"><span class="brand-mark">TL</span><span>TalentLens</span></a><button class="icon-button mobile-close" data-sidebar-close>×</button></div>
+      <button class="new-role-button" data-toast="New role workflow opened"><span>＋</span>Create new role</button>
+      <nav class="side-nav" aria-label="Primary navigation">
+        <span class="side-label">RECRUITING</span>
+        <a class="nav-item active" href="#"><span class="nav-symbol">⌂</span>Dashboard</a>
+        <a class="nav-item" href="#candidates"><span class="nav-symbol">◉</span>Candidates <em>148</em></a>
+        <a class="nav-item" href="#pipeline"><span class="nav-symbol">⌁</span>Hiring pipeline</a>
+        <a class="nav-item" href="#roles"><span class="nav-symbol">▣</span>Open roles <em>8</em></a>
+        <span class="side-label">INTELLIGENCE</span>
+        <a class="nav-item" href="#bias"><span class="nav-symbol">◈</span>Bias monitor</a>
+        <a class="nav-item" href="#"><span class="nav-symbol">⌘</span>Reports</a>
+        <span class="side-label">WORKSPACE</span>
+        <a class="nav-item" href="#"><span class="nav-symbol">♙</span>Team</a>
+        <a class="nav-item" href="#"><span class="nav-symbol">⚙</span>Settings</a>
+      </nav>
+      <div class="sidebar-card talent-tip"><span>✦</span><div><strong>AI sourcing assistant</strong><small>12 new matches found</small><button class="text-button">Review matches</button></div></div>
+      <div class="user-row"><span class="avatar">AM</span><span><strong>Alex Morgan</strong><small>Recruiting Lead</small></span><span class="chevron">⋯</span></div>
+    </aside>
+
+    <main class="dashboard-main">
+      <header class="topbar">
+        <button class="icon-button menu-button" data-sidebar-open>☰</button>
+        <div class="breadcrumbs"><span>Recruiting</span><b>/</b><strong>Dashboard</strong></div>
+        <div class="top-actions"><button class="search-button" data-search><span>⌕</span> Search candidates <kbd>⌘K</kbd></button><button class="icon-button">♢<i class="notification-dot"></i></button><span class="top-avatar">MI</span></div>
+      </header>
+
+      <div class="dashboard-content">
+        <section class="page-heading">
+          <div><p class="kicker">TALENT INTELLIGENCE</p><h1>Good morning, Alex</h1><p>Here is what is moving across your hiring pipeline today.</p></div>
+          <div class="heading-actions"><button class="secondary-button" data-toast="Report downloaded">Download report</button><button class="primary-button" data-toast="New role workflow opened">＋ Create role</button></div>
+        </section>
+
+        <section class="metric-grid" aria-label="Recruitment metrics">
+          <article class="metric-card"><div class="metric-card__head"><span>Active candidates</span><span class="metric-icon violet">◉</span></div><strong>148</strong><p><span class="positive">↗ 18</span> this week</p><div class="sparkline sparkline--violet"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+          <article class="metric-card"><div class="metric-card__head"><span>Time to shortlist</span><span class="metric-icon cyan">◷</span></div><strong>2.4<span> days</span></strong><p><span class="positive">↓ 32%</span> faster than target</p><div class="benchmark"><i style="width:68%"></i><span>Target 3.5d</span></div></article>
+          <article class="metric-card"><div class="metric-card__head"><span>Interview rate</span><span class="metric-icon green">↗</span></div><strong>38.6%</strong><p><span class="positive">↗ 4.2%</span> vs last month</p><div class="meter"><i style="width:78%"></i></div></article>
+          <article class="metric-card"><div class="metric-card__head"><span>Fairness health</span><span class="metric-icon amber">◈</span></div><strong>96<span>/100</span></strong><p><span class="status-pill success">Balanced</span> across 5 cohorts</p><div class="ring-score talent-ring" style="--score:96"><span>96</span></div></article>
+        </section>
+
+        <section class="content-grid content-grid--candidate" id="candidates">
+          <article class="panel candidate-panel">
+            <div class="panel-heading"><div><span class="eyebrow">AI SHORTLIST</span><h2>Top candidates for Product Designer</h2><p>Ranked by job evidence, not demographic signals.</p></div><div class="panel-actions"><span class="status-pill neutral">42 applicants</span><button class="icon-button">⋯</button></div></div>
+            <div class="candidate-list">
+              <button class="candidate-row selected" data-candidate="ananya"><span class="rank-badge">1</span><span class="candidate-avatar coral">AS</span><span class="candidate-main"><strong>Ananya Sharma</strong><small>Senior Product Designer · Bengaluru</small><span><i>FinTech</i><i>Design systems</i><i>Research</i></span></span><span class="match-score"><b>94</b><small>Match</small></span><span class="row-arrow">›</span></button>
+              <button class="candidate-row" data-candidate="arjun"><span class="rank-badge">2</span><span class="candidate-avatar blue">AR</span><span class="candidate-main"><strong>Arjun Rao</strong><small>Product Designer · Chennai</small><span><i>B2B SaaS</i><i>Figma</i><i>Analytics</i></span></span><span class="match-score"><b>91</b><small>Match</small></span><span class="row-arrow">›</span></button>
+              <button class="candidate-row" data-candidate="meera"><span class="rank-badge">3</span><span class="candidate-avatar mint">MN</span><span class="candidate-main"><strong>Meera Nair</strong><small>UX Designer · Hyderabad</small><span><i>HealthTech</i><i>Prototyping</i><i>A11y</i></span></span><span class="match-score"><b>89</b><small>Match</small></span><span class="row-arrow">›</span></button>
+              <button class="candidate-row" data-candidate="karthik"><span class="rank-badge">4</span><span class="candidate-avatar gold">KK</span><span class="candidate-main"><strong>Karthik Kumar</strong><small>Interaction Designer · Coimbatore</small><span><i>Mobile</i><i>Motion</i><i>Testing</i></span></span><span class="match-score"><b>86</b><small>Match</small></span><span class="row-arrow">›</span></button>
+            </div>
+            <div class="panel-footer"><button class="secondary-button">View all candidates</button><small>Scores exclude name, photo, age and gender</small></div>
+          </article>
+
+          <aside class="panel candidate-detail" id="candidateDetail">
+            <div class="detail-header"><span class="candidate-avatar coral large">AS</span><div><span class="status-pill success">Highly recommended</span><h2>Ananya Sharma</h2><p>Senior Product Designer · 6.8 years</p></div><button class="icon-button">⋯</button></div>
+            <div class="match-hero"><div class="score-orbit"><strong>94</strong><span>Overall match</span></div><div><h3>Strong role fit</h3><p>Evidence aligns across experience, skills and portfolio outcomes.</p></div></div>
+            <div class="score-breakdown">
+              <div><span><b>Core skills</b><em>97%</em></span><i><b style="width:97%"></b></i></div>
+              <div><span><b>Relevant experience</b><em>94%</em></span><i><b style="width:94%"></b></i></div>
+              <div><span><b>Portfolio evidence</b><em>91%</em></span><i><b style="width:91%"></b></i></div>
+              <div><span><b>Role preferences</b><em>86%</em></span><i><b style="width:86%"></b></i></div>
+            </div>
+            <div class="ai-rationale"><span>✦</span><p><strong>Why ranked #1?</strong>Ananya led two enterprise design systems, improved task completion by 31% and has direct regulated-finance experience.</p></div>
+            <div class="detail-actions"><button class="primary-button" data-toast="Ananya moved to interview">Move to interview</button><button class="secondary-button" data-toast="Candidate profile opened">View full profile</button></div>
+          </aside>
+        </section>
+
+        <section class="content-grid" id="pipeline">
+          <article class="panel pipeline-panel">
+            <div class="panel-heading"><div><span class="eyebrow">HIRING PIPELINE</span><h2>Candidate flow</h2><p>Conversion across stages for all active roles.</p></div><select><option>Last 30 days</option><option>Last 90 days</option></select></div>
+            <div class="pipeline-flow">
+              <div><span class="pipeline-icon violet">◉</span><strong>428</strong><small>Applied</small><em>100%</em></div><i><b style="width:100%"></b></i>
+              <div><span class="pipeline-icon blue">⌕</span><strong>148</strong><small>Screened</small><em>34.6%</em></div><i><b style="width:68%"></b></i>
+              <div><span class="pipeline-icon cyan">♙</span><strong>57</strong><small>Interview</small><em>13.3%</em></div><i><b style="width:46%"></b></i>
+              <div><span class="pipeline-icon green">✓</span><strong>12</strong><small>Offer</small><em>2.8%</em></div>
+            </div>
+            <div class="pipeline-insight"><span class="metric-icon violet">✦</span><p><strong>AI insight</strong>Screening-to-interview conversion improved 6.2% after updating evidence weights.</p><button class="text-button">View analysis</button></div>
+          </article>
+
+          <article class="panel bias-panel" id="bias">
+            <div class="panel-heading"><div><span class="eyebrow">RESPONSIBLE AI</span><h2>Bias monitor</h2></div><span class="status-pill success">All checks passed</span></div>
+            <div class="bias-score"><div class="gauge-ring talent-gauge"><span>96<small>/100</small></span></div><div><h3>Healthy balance</h3><p>Selection rates remain within configured parity thresholds.</p></div></div>
+            <div class="cohort-list">
+              <div><span>Gender parity</span><div class="mini-meter"><i style="width:97%"></i></div><b>97</b></div>
+              <div><span>Regional parity</span><div class="mini-meter"><i style="width:94%"></i></div><b>94</b></div>
+              <div><span>Experience parity</span><div class="mini-meter"><i style="width:96%"></i></div><b>96</b></div>
+            </div>
+            <button class="quiet-button">Open fairness report →</button>
+          </article>
+        </section>
+
+        <section class="content-grid" id="roles">
+          <article class="panel role-table-panel">
+            <div class="panel-heading"><div><span class="eyebrow">OPEN ROLES</span><h2>Hiring progress</h2></div><button class="text-button">View all roles</button></div>
+            <div class="responsive-table"><table><thead><tr><th>Role</th><th>Owner</th><th>Candidates</th><th>Stage</th><th>Health</th></tr></thead><tbody>
+              <tr><td><strong>Product Designer</strong><small>Chennai · Hybrid</small></td><td><span class="tiny-avatar">AM</span>Alex</td><td><b>42</b></td><td><span class="stage-bar"><i style="width:68%"></i></span>Interview</td><td><span class="status-pill success">On track</span></td></tr>
+              <tr><td><strong>Frontend Engineer</strong><small>Bengaluru · Remote</small></td><td><span class="tiny-avatar blue">RS</span>Riya</td><td><b>68</b></td><td><span class="stage-bar"><i style="width:42%"></i></span>Screening</td><td><span class="status-pill warning">Watch</span></td></tr>
+              <tr><td><strong>Data Analyst</strong><small>Puducherry · On-site</small></td><td><span class="tiny-avatar mint">AK</span>Arun</td><td><b>38</b></td><td><span class="stage-bar"><i style="width:82%"></i></span>Offer</td><td><span class="status-pill success">On track</span></td></tr>
+            </tbody></table></div>
+          </article>
+          <article class="panel parsing-panel">
+            <div class="panel-heading"><div><span class="eyebrow">RESUME PARSING</span><h2>Evidence extraction</h2></div><span class="status-pill neutral">Live</span></div>
+            <div class="parsing-visual"><div class="document-sheet"><i></i><i></i><i></i><i></i><span>CV</span></div><div class="parsing-lines"><i></i><i></i><i></i></div><div class="evidence-cloud"><span>Skills</span><span>Impact</span><span>Tenure</span><span>Education</span></div></div>
+            <p>AI extracts verifiable job evidence and maps it to role criteria. Recruiters approve every recommendation.</p>
+            <div class="model-line"><span>Parsing accuracy</span><strong>98.3%</strong></div>
+          </article>
+        </section>
+        <footer class="dashboard-footer">TalentLens student concept · Candidate data is fictional</footer>
+      </div>
+    </main>
+  </div>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <div class="search-modal" data-search-modal hidden><div><button class="icon-button" data-search-close>×</button><span>⌕</span><input autofocus placeholder="Search candidate, skill or role..."><small>Try “Product Designer”</small></div></div>
+  <script src="app.js"></script>
+</body>
+</html>
