@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AI Explainability Dashboard student concept.">
+  <title>ClarityAI — Explainability Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="app-body xai-theme">
+  <div class="dashboard-app">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar__head">
+        <a class="brand" href="index.html"><span class="brand-mark">C</span><span>ClarityAI</span></a>
+        <button class="icon-button mobile-close" data-sidebar-close aria-label="Close navigation">×</button>
+      </div>
+      <div class="workspace-select">
+        <span class="workspace-icon">N</span>
+        <span><small>Workspace</small><strong>Nova Lending</strong></span>
+        <span class="chevron">⌄</span>
+      </div>
+      <nav class="side-nav" aria-label="Primary navigation">
+        <span class="side-label">MONITOR</span>
+        <a class="nav-item active" href="#"><span class="nav-symbol">⌂</span>Overview</a>
+        <a class="nav-item" href="#decisions"><span class="nav-symbol">⌁</span>Decisions <em>24</em></a>
+        <a class="nav-item" href="#fairness"><span class="nav-symbol">◎</span>Fairness</a>
+        <a class="nav-item" href="#models"><span class="nav-symbol">◇</span>Models</a>
+        <span class="side-label">MANAGE</span>
+        <a class="nav-item" href="#"><span class="nav-symbol">⌘</span>Audit logs</a>
+        <a class="nav-item" href="#"><span class="nav-symbol">⚙</span>Settings</a>
+      </nav>
+      <div class="sidebar-card">
+        <span class="pulse-dot"></span>
+        <div><strong>All systems healthy</strong><small>Last checked 2m ago</small></div>
+      </div>
+      <div class="user-row">
+        <span class="avatar">MI</span>
+        <span><strong>Alex Morgan</strong><small>Risk Analyst</small></span>
+        <span class="chevron">⋯</span>
+      </div>
+    </aside>
+
+    <main class="dashboard-main">
+      <header class="topbar">
+        <button class="icon-button menu-button" data-sidebar-open aria-label="Open navigation">☰</button>
+        <div class="breadcrumbs"><span>Workspace</span><b>/</b><strong>Overview</strong></div>
+        <div class="top-actions">
+          <button class="search-button" data-search><span>⌕</span> Search decisions <kbd>⌘K</kbd></button>
+          <button class="icon-button" aria-label="Notifications">♢<i class="notification-dot"></i></button>
+          <button class="primary-button" data-toast="Audit report exported">Export report</button>
+        </div>
+      </header>
+
+      <div class="dashboard-content">
+        <section class="page-heading">
+          <div><p class="kicker">AI GOVERNANCE CENTER</p><h1>Decision intelligence</h1><p>Monitor model outcomes, investigate decisions and build stakeholder trust.</p></div>
+          <div class="date-filter"><span>◷</span><span><small>Reporting period</small><strong>Jul 22 – Aug 20, 2026</strong></span><span>⌄</span></div>
+        </section>
+
+        <section class="metric-grid" aria-label="Key metrics">
+          <article class="metric-card"><div class="metric-card__head"><span>Decisions reviewed</span><span class="metric-icon purple">⌁</span></div><strong>12,482</strong><p><span class="positive">↗ 8.4%</span> vs last period</p><div class="sparkline sparkline--purple"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+          <article class="metric-card"><div class="metric-card__head"><span>Avg. confidence</span><span class="metric-icon cyan">◎</span></div><strong>91.7%</strong><p><span class="positive">↗ 2.1%</span> above target</p><div class="meter"><i style="width:91.7%"></i></div></article>
+          <article class="metric-card"><div class="metric-card__head"><span>Fairness score</span><span class="metric-icon green">◈</span></div><strong>94<span>/100</span></strong><p><span class="status-pill success">Healthy</span> no drift detected</p><div class="ring-score" style="--score:94"><span>94</span></div></article>
+          <article class="metric-card"><div class="metric-card__head"><span>Needs attention</span><span class="metric-icon amber">!</span></div><strong>24</strong><p><span class="warning-text">6 high priority</span> reviews</p><button class="quiet-button" data-toast="Opened priority review queue">Review queue →</button></article>
+        </section>
+
+        <section class="content-grid content-grid--wide" id="decisions">
+          <article class="panel decision-panel">
+            <div class="panel-heading"><div><span class="eyebrow">FEATURED DECISION</span><h2>Loan application #NL-88421</h2></div><span class="status-pill success">Approved</span></div>
+            <div class="decision-summary">
+              <div class="confidence-gauge"><div class="gauge-ring"><span>93<small>%</small></span></div><p>Model confidence</p></div>
+              <div class="decision-copy"><h3>Why this decision?</h3><p>The applicant shows strong repayment capacity and stable financial behavior. Three positive factors outweighed one moderate risk signal.</p><div class="explanation-note"><span>✦</span><p><strong>Plain-language summary</strong>The applicant is likely to repay on time based on income stability and credit history.</p></div></div>
+            </div>
+            <div class="factor-list">
+              <div class="factor-row"><span class="factor-rank">01</span><div><strong>Debt-to-income ratio</strong><small>28% · Strong affordability</small></div><div class="impact-bar"><i class="positive-bar" style="width:88%"></i></div><b class="positive">+34%</b></div>
+              <div class="factor-row"><span class="factor-rank">02</span><div><strong>Credit history</strong><small>7.4 years · Consistent</small></div><div class="impact-bar"><i class="positive-bar" style="width:72%"></i></div><b class="positive">+27%</b></div>
+              <div class="factor-row"><span class="factor-rank">03</span><div><strong>Income stability</strong><small>42 months · Same employer</small></div><div class="impact-bar"><i class="positive-bar" style="width:56%"></i></div><b class="positive">+19%</b></div>
+              <div class="factor-row"><span class="factor-rank">04</span><div><strong>Recent credit enquiries</strong><small>3 in 90 days · Moderate risk</small></div><div class="impact-bar"><i class="negative-bar" style="width:31%"></i></div><b class="negative">−8%</b></div>
+            </div>
+            <div class="panel-footer"><button class="secondary-button" data-toast="Evidence drawer opened">View all evidence</button><button class="text-button" data-toast="Decision marked for human review">Flag for review</button></div>
+          </article>
+
+          <aside class="stacked-panels">
+            <article class="panel timeline-panel">
+              <div class="panel-heading"><div><span class="eyebrow">DECISION TRACE</span><h2>What happened</h2></div><button class="icon-button">⋯</button></div>
+              <ol class="timeline">
+                <li class="done"><span></span><div><strong>Application received</strong><small>Aug 20 · 10:42:08</small></div><em>0.2s</em></li>
+                <li class="done"><span></span><div><strong>Data verified</strong><small>12 checks passed</small></div><em>1.8s</em></li>
+                <li class="done"><span></span><div><strong>Model evaluated</strong><small>CreditRisk v4.2</small></div><em>0.6s</em></li>
+                <li class="done"><span></span><div><strong>Fairness check</strong><small>No disparity detected</small></div><em>0.3s</em></li>
+                <li class="current"><span></span><div><strong>Decision issued</strong><small>Approved automatically</small></div><em>2.9s</em></li>
+              </ol>
+            </article>
+            <article class="panel model-card" id="models">
+              <div class="panel-heading"><div><span class="eyebrow">ACTIVE MODEL</span><h2>CreditRisk v4.2</h2></div><span class="status-pill success">Live</span></div>
+              <div class="model-stats"><div><small>Accuracy</small><strong>96.2%</strong></div><div><small>Last trained</small><strong>12 days ago</strong></div></div>
+              <div class="model-line"><span>Model health</span><strong class="positive">Excellent</strong></div>
+              <div class="segmented-health"><i></i><i></i><i></i><i></i><i></i></div>
+            </article>
+          </aside>
+        </section>
+
+        <section class="content-grid" id="fairness">
+          <article class="panel fairness-panel">
+            <div class="panel-heading"><div><span class="eyebrow">FAIRNESS MONITOR</span><h2>Approval parity by cohort</h2><p>Comparing approval rates across protected groups.</p></div><select aria-label="Fairness dimension"><option>Gender</option><option>Age group</option><option>Region</option></select></div>
+            <div class="chart-area">
+              <div class="chart-y"><span>100%</span><span>75%</span><span>50%</span><span>25%</span><span>0%</span></div>
+              <div class="bar-chart">
+                <div><span class="bar-value">72.4%</span><i style="height:72.4%"></i><small>Women</small></div>
+                <div><span class="bar-value">74.1%</span><i style="height:74.1%"></i><small>Men</small></div>
+                <div><span class="bar-value">73.6%</span><i style="height:73.6%"></i><small>Non-binary</small></div>
+                <div class="average-line"><span>Overall 73.4%</span></div>
+              </div>
+            </div>
+            <div class="fairness-insight"><span class="metric-icon green">✓</span><p><strong>Within fairness threshold</strong>Maximum cohort difference is 1.7%, below your 5% alert threshold.</p></div>
+          </article>
+
+          <article class="panel review-table-panel">
+            <div class="panel-heading"><div><span class="eyebrow">REVIEW QUEUE</span><h2>Recent flagged decisions</h2></div><button class="text-button">View all</button></div>
+            <div class="responsive-table">
+              <table>
+                <thead><tr><th>Decision</th><th>Reason</th><th>Confidence</th><th>Priority</th><th></th></tr></thead>
+                <tbody>
+                  <tr><td><strong>#NL-88394</strong><small>Mortgage</small></td><td>Thin credit file</td><td><b>61%</b></td><td><span class="status-pill danger">High</span></td><td>›</td></tr>
+                  <tr><td><strong>#NL-88371</strong><small>Personal loan</small></td><td>Fairness variance</td><td><b>68%</b></td><td><span class="status-pill warning">Medium</span></td><td>›</td></tr>
+                  <tr><td><strong>#NL-88358</strong><small>Auto loan</small></td><td>Data mismatch</td><td><b>72%</b></td><td><span class="status-pill warning">Medium</span></td><td>›</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+        </section>
+        <footer class="dashboard-footer">ClarityAI student concept · All data shown is fictional</footer>
+      </div>
+    </main>
+  </div>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <div class="search-modal" data-search-modal hidden><div><button class="icon-button" data-search-close>×</button><span>⌕</span><input autofocus placeholder="Search decision ID, applicant or model..."><small>Try “NL-88421”</small></div></div>
+  <script src="app.js"></script>
+</body>
+</html>
